@@ -148,7 +148,7 @@ export const portfolioContent: PortfolioData = {
       year: '2026',
       imageUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80',
       imageAlt: 'lendNborrow web application screenshot',
-      destinationUrl: 'https://github.com/cruzatemanuel/lendNborrow',
+      destinationUrl: 'https://lendnborrow.onrender.com/',
       accentColor: '#09090b',
       featured: true,
       tags: ['JavaScript', 'Node.js', 'Express', 'PostgreSQL', 'Supabase', 'Chart.js'],
