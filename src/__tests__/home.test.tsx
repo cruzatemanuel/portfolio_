@@ -16,7 +16,7 @@ describe('Home Page', () => {
     );
 
     expect(screen.getByText('Emanuel Cruzat')).toBeInTheDocument();
-    expect(screen.getByText(/Aspiring Data Engineer/i)).toBeInTheDocument();
+    expect(screen.getByText(/Aspiring Software Engineer/i)).toBeInTheDocument();
     expect(screen.getByText(/View R/i)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'LinkedIn Profile' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'GitHub Profile' })).toBeInTheDocument();
