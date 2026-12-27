@@ -62,7 +62,7 @@ export const Home: React.FC = () => {
             <h1 className={styles.developerName}>{profile.name}</h1>
             <span className={styles.primaryJobTitle}>
               <ShinyText
-                text={profile.role}
+                text="Aspiring Data Engineer"
                 speed={3}
                 color="var(--color-text-secondary)"
                 shineColor="var(--color-accent)"
