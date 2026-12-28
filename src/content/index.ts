@@ -3,7 +3,7 @@ import { PortfolioData } from '../types/content';
 export const portfolioContent: PortfolioData = {
   profile: {
     name: 'Emanuel Cruzat',
-    role: 'Software & Data Engineer',
+    role: 'Aspiring Data Engineer',
     bio: 'Specializing in scalable data pipelines, high-throughput distributed architectures, and clean, high-performance web systems.',
     portraitUrl: './assets/profile_primary.png',
     portraitHoverUrl: './assets/profile_hover.png',
